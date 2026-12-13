@@ -1,6 +1,6 @@
 # typescript-library-template
 
-[![CI](https://github.com/auricvex/typescript-library-template/actions/workflows/ci.yml/badge.svg)](https://github.com/auricvex/typescript-library-template/actions/workflows/ci.yml)
+[![CI](https://github.com/auricvex-labs/typescript-library-template/actions/workflows/ci.yml/badge.svg)](https://github.com/auricvex-labs/typescript-library-template/actions/workflows/ci.yml)
 
 A template for publishable TypeScript libraries: ESM-only, strict
 TypeScript, pnpm, tsdown, Biome, and Vitest, with the published package

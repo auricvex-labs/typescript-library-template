@@ -9,15 +9,15 @@
     "esm",
     "pnpm"
   ],
-  "homepage": "https://github.com/auricvex/typescript-library-template#readme",
+  "homepage": "https://github.com/auricvex-labs/typescript-library-template#readme",
   "bugs": {
-    "url": "https://github.com/auricvex/typescript-library-template/issues"
+    "url": "https://github.com/auricvex-labs/typescript-library-template/issues"
   },
   "license": "MIT",
   "author": "Ade M Ramdani <auricvex@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/auricvex/typescript-library-template.git"
+    "url": "git+https://github.com/auricvex-labs/typescript-library-template.git"
   },
   "type": "module",
   "sideEffects": false,
